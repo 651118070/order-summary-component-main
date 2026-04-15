@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Exo:ital,wght@0,100..900;1,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Instrument+Serif:ital@0;1&family=Jost:ital,wght@0,100..900;1,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Orbitron:wght@400..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+:root{
+--Blue_100: hsl(225, 100%, 94%);
+--Blue_700: hsl(245, 75%, 52%);
+
+--Blue_50: hsl(225, 100%, 98%);
+--Gray_600: hsl(224, 23%, 55%);
+--Blue_950: hsl(223, 47%, 23%);
+}
+html{
+    font-size: 62.5%;
+}
+body{
+    overflow-x: hidden;
+    font-family: "Red Hat Display", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-size: 1.8rem;
+    background:var(--Blue_50) url(../images/pattern-background-desktop.svg) no-repeat center/cover;
+    
+}
+.container{
+    max-width: 375px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    border-radius: 1rem;
+    background-color: #fff;
+    gap: 2rem;
+    
+}
+.image{
+    width: 100%;
+}
+.image img{
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    width: inherit;
+}
+.order{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.order h1{
+    color: var(--Blue_950);
+}
+.order p{
+    text-align: center;
+    font-size: 1.5rem;
+    color: var(--Gray_600);
+}
+.annual{
+    display: flex;
+    background-color: var(--Blue_50);
+    border-radius: 1rem;
+    padding: 1rem;
+    align-items: center;
+    gap: 6rem;
+    justify-content: space-between;
+}
+
+.plan{
+    display: flex;
+    font-size: 1.3rem;
+    gap: 1rem;
+    align-items: center;
+}
+.annual a{
+    color: var(--Blue_700);
+    font-weight: bold;
+    transition: .5s ease;
+}
+.annual a:hover{
+    opacity: .7;
+}
+.year h2{
+    color: var(--Blue_950);
+    font-weight: bold;
+}
+.year span{
+    color: var(--Gray_600); 
+}
+.payment{
+    background-color: var(--Blue_700);
+    border: none;
+    width: 80%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 1rem 1rem var(--Blue_100);
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: .5s ease;
+}
+.payment:hover{
+    cursor: pointer;
+   opacity: .7;
+}
+.cancel{
+   background-color: transparent;
+    border: none;
+    width: 80%;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    color: var(--Blue_950);
+    font-size: 1.5rem;
+    font-weight: bold; 
+    transition: .5s ease;  
+}
+.cancel:hover{
+    opacity: .7;
+}
